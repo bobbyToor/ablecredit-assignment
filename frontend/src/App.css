@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap');
+
+:root {
+  /* font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; */
+  /* line-height: 1.5; */
+
+  font-family: 'Geist', sans-serif;
+  font-optical-sizing: auto;
+
+  font-weight: 400;
+  color: #0f172a;
+  background-color: #f5f6fb;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #f5f6fb;
+}
+
+button {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 0.6rem 0.8rem;
+  font-size: 1rem;
+  font-weight: 400;
+  cursor: pointer;
+  background-color: #ffffff;
+  color: black;
+}
+
+button:active {
+  scale: 0.96;
+}
+
+button:hover {
+  opacity: 0.6;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.button_primary {
+  background-color: #2563eb;
+  border: none;
+  color: white;
+}
+
+.button_red {
+  color: rgb(252, 102, 102);
+  border: 1px solid rgb(251, 155, 155);
+}
+
+.iconbutton {
+  display: flex;
+  padding: 0.4rem 0.6rem;
+  border-radius: 4px;
+  background-color: #f5f6fb;
+  border: 1px solid #cbd5e1;
+}
+
+textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #d4d8e3;
+  font-size: 1rem;
+}
+
+pre {
+  max-width: 600px;
+}
+
+#root {
+  width: 100%;
+}
+
+.input__text {
+  font-size: 16px;
+  border: 1px solid rgb(179, 179, 179);
+  border-radius: 4px;
+  height: 32px;
+  padding-inline: 8px;
+}
+
+.pagination__input {
+  width: 32px;
+  height: 28px;
+  padding-inline: 2px;
+  text-align: center;
+  font-size: 16px;
+  border: 1px solid rgb(207, 207, 207);
+  border-radius: 4px;
+}
+
+.container {
+  /* max-width: 1100px; */
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.auth-wrapper {
+  display: flex;
+  justify-content: center;
+  padding-top: 4rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid rgb(222, 222, 222);
+  padding: 1rem;
+  box-shadow: 1px 0px 10px 1px rgb(205 205 205 / 8%);
+  margin-bottom: 1.5rem;
+}
+
+.grid {
+  display: flex;
+  /* grid-template-columns: 1fr 1fr; */
+  gap: 1.5rem;
+}
+
+.files-table {
+  width: 50%;
+  font-family: 'Roboto Mono', monospace;
+  /* font-family: 'Geist Mono', monospace; */
+  /* font-family: 'Noto Sans Mono', monospace; */
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+.file-details {
+  width: 50%;
+  /* font-family: 'Roboto Mono', monospace; */
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.muted {
+  color: #64748b;
+}
+
+.error {
+  color: #dc2626;
+  font-weight: 400;
+}
+
+.link {
+  background: transparent;
+  color: #2563eb;
+  padding: 0;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  font-size: 14px;
+  text-align: left;
+  padding: 0.75rem 0.5rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+td.truncate {
+  max-width: 150px; /* set your limit */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+tr {
+  cursor: pointer;
+}
+
+tr:hover {
+  background-color: #f1f5f9;
+}
+
+.active-row {
+  background-color: #e0edff;
+}
+
+.badge {
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: 'Geist', sans-serif;
+}
+
+.badge.gray {
+  background-color: #e2e8f0;
+  color: #475569;
+}
+.badge.blue {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+}
+.badge.green {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+.badge.red {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+pre {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  padding: 1rem;
+  border-radius: 8px;
+  max-height: 300px;
+  overflow: auto;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
